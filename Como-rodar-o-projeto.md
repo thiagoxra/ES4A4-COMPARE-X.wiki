@@ -37,4 +37,15 @@ Próximo passo é rodar o cucumber (Deve estar na pasta do projeto para isso)
 ~~~
 ./gradlew cucumber
 ~~~
+## Caso você esteja no pc da faculdade 
 
+* Crie um arquivo na raiz chamado: **gradle.properties** com o conteúdo:
+~~~java
+systemProp.http.proxyHost=10.100.2.253
+systemProp.http.proxyPort=3128
+systemProp.http.nonProxyHosts=localhost|127.0.0.1|10.10.1.*
+systemProp.https.proxyHost=10.100.2.253
+systemProp.https.proxyPort=3128
+systemProp.https.nonProxyHosts=localhost|127.0.0.1|10.10.1.*
+systemProp.file.encoding=utf-8
+~~~
